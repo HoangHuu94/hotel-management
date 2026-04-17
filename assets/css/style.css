@@ -1,0 +1,248 @@
+/* FULL CSS CUSTOM FOR HOTEL MANAGEMENT SYSTEM 
+   Style: Cao Lanh Hotel (caolanhhotel.com)
+*/
+
+/* --- 1. BIẾN MÀU SẮC & CẤU HÌNH CHUNG --- */
+:root {
+    --p-blue: #004a8c;
+    --hero-bg: linear-gradient(135deg, #e0f7fa 0%, #b2ebf2 100%);
+    --teal-teal: #00796b;
+    --yellow-caolanh: #ffc107;
+}
+
+body {
+    font-family: 'Roboto', 'Segoe UI', Tahoma, sans-serif;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* --- 2. NAVBAR (Bổ sung mới) --- */
+.navbar {
+    background-color: #fff !important;
+    transition: all 0.3s;
+}
+
+.nav-link {
+    font-size: 13px;
+    font-weight: bold;
+    color: #333 !important;
+    border-radius: 50px; /* Bo góc để tạo cục xanh tròn */
+    transition: 0.3s ease;
+    padding: 8px 20px !important;
+}
+
+/* Hiệu ứng khi hover vào menu */
+.nav-link:hover {
+    color: var(--p-blue) !important;
+    background-color: #f8f9fa;
+}
+
+/* Class Active: Cục xanh dương đứng yên khi chọn trang */
+.active-custom {
+    background-color: var(--p-blue) !important;
+    color: #ffffff !important; /* Chữ trắng rõ nét */
+    box-shadow: 0 4px 10px rgba(0, 74, 140, 0.2);
+}
+
+/* Ô tìm kiếm bo tròn trên Navbar */
+.input-group.rounded-pill {
+    border: 1px solid #ddd;
+    background-color: #f8f9fa;
+}
+
+.input-group.rounded-pill .form-control {
+    font-size: 13px;
+}
+
+/* --- 3. HERO SECTION & COLLAGE ẢNH TRÒN --- */
+.hero-section { 
+    background: var(--hero-bg); 
+    height: 85vh; 
+    padding-top: 50px; 
+    position: relative; 
+    overflow: hidden; 
+}
+
+.hero-title { 
+    font-family: 'Playfair Display', serif; 
+    font-size: 5rem; 
+    font-weight: 800; 
+    color: var(--p-blue); 
+    line-height: 1.1; 
+}
+
+.collage-container { 
+    position: relative; 
+    height: 450px; 
+    margin-left: 50px; 
+}
+
+.circle-img { 
+    border-radius: 50%; 
+    border: 8px solid white; 
+    position: absolute; 
+    background-size: cover; 
+    background-position: center; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+}
+
+.img-1 { width: 380px; height: 380px; right: 0; top: 0; z-index: 3; }
+.img-2 { width: 220px; height: 220px; left: 0; bottom: 0; z-index: 2; }
+.img-3 { width: 160px; height: 160px; left: 80px; top: 50px; z-index: 1; }
+
+/* --- 4. BOOKING BAR --- */
+.booking-bar { 
+    margin-top: -60px; 
+    position: relative; 
+    z-index: 100; 
+}
+
+/* --- 5. VÌ SAO CHỌN CHÚNG TÔI (Feature Circles) --- */
+.feature-circle { 
+    width: 150px; 
+    height: 150px; 
+    border-radius: 50%; 
+    background: var(--teal-teal); 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: white; 
+    border: 5px solid #eee; 
+    margin-bottom: 15px; 
+    transition: 0.3s;
+}
+
+.feature-circle:hover {
+    transform: rotate(10deg) scale(1.05);
+}
+
+/* --- 6. DỊCH VỤ ĐẶC TRƯNG --- */
+.hotel-title-blue { 
+    color: var(--p-blue); 
+    font-weight: bold; 
+    font-family: 'Playfair Display', serif; 
+}
+
+.service-circle-wrapper { 
+    width: 260px; 
+    height: 260px; 
+    border-radius: 50%; 
+    border: 2px dashed var(--teal-teal); 
+    padding: 10px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    transition: 0.3s; 
+    overflow: hidden;
+}
+
+.service-circle-wrapper img { 
+    width: 100%; 
+    height: 100%; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    transition: 0.5s;
+}
+
+.service-circle-wrapper:hover img {
+    transform: scale(1.1);
+}
+
+.btn-service-label { 
+    border: 2px solid var(--p-blue) !important; 
+    color: #333 !important; 
+    font-weight: bold; 
+    width: 90%; 
+    font-size: 14px;
+}
+
+/* --- 7. HỆ THỐNG PHÒNG & LOẠI PHÒNG --- */
+.room-item-wide { 
+    border-radius: 10px; 
+    transition: 0.3s; 
+}
+
+.room-item-wide:hover { 
+    transform: translateY(-5px); 
+}
+
+.room-label-dark { 
+    position: absolute; 
+    bottom: 0; 
+    left: 0; 
+    width: 100%; 
+    background: rgba(0,0,0,0.6); 
+    color: white; 
+    padding: 10px 20px; 
+    font-weight: bold; 
+}
+
+.price-badge-blue { 
+    position: absolute; 
+    bottom: 0; 
+    right: 0; 
+    background: var(--p-blue); 
+    color: white; 
+    padding: 10px 20px; 
+    clip-path: polygon(10% 0, 100% 0, 100% 100%, 0% 100%); 
+    font-weight: bold;
+}
+
+/* Ô tiện ích nhỏ trong trang loại phòng */
+.amenity-box {
+    background: white; 
+    border: 1px solid #ddd;
+    padding: 5px 15px; 
+    font-size: 13px; 
+    color: #666;
+    border-radius: 2px;
+}
+
+/* --- 8. ALBUM HÌNH ẢNH --- */
+.decorative-divider {
+    width: 150px;
+    height: 15px;
+    background: url('https://caolanhhotel.com/images/title-decoration.png') no-repeat center;
+    background-size: contain;
+    margin: 0 auto;
+}
+
+.album-item {
+    overflow: hidden;
+    cursor: pointer;
+    background: #f8f9fa;
+    border-radius: 4px;
+}
+
+.album-item img {
+    transition: 0.5s;
+    height: 250px; 
+    object-fit: cover;
+}
+
+.album-item:hover img {
+    transform: scale(1.1);
+    filter: brightness(80%);
+}
+
+.btn-light.text-muted {
+    background-color: #f1f1f1;
+    border: none;
+}
+
+/* --- 9. TIN TỨC & FOOTER --- */
+.news-list img { 
+    object-fit: cover; 
+    height: 70px; 
+    border-radius: 4px;
+}
+
+.footer-caolanh {
+    background-color: #004a8c;
+    color: white;
+}
+
+.map-container {
+    border: 3px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
